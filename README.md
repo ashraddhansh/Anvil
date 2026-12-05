@@ -1,4 +1,4 @@
-# Cursor Barebone
+# Anvil
 
 - This is a small AI agent project that works rudimentary like LLM code agents(example: cursor, claude).
 - It is powered by Gemini AI.
